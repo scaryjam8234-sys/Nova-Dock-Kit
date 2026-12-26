@@ -1,0 +1,6 @@
+id=nova_dock_kit
+name=Nova Dock Kit
+version=v1.4
+versionCode=5
+author=scaryjam823
+description=16:9 when docked (with a 4:3 toggle) and 4:3 in handheld, a TV output resolution and refresh rate picker, and controller combos for Back, volume, notifications and more. Settings in /data/adb/padkeys.
