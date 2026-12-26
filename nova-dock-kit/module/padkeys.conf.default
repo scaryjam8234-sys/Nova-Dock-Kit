@@ -1,0 +1,25 @@
+# padkeys settings. Changes take effect within a few seconds.
+# Edit with padkeys-setup.sh, or by hand in any root text editor.
+#
+# device: part of the controller's name, or "any" for every controller.
+# modifier: the button you hold. BTN_SELECT is Select/View (the default).
+#   BTN_THUMBR is R3, handy if you map a back paddle to R3.
+# Every other line is:  BUTTON=command to run
+#
+# Button names: BTN_SOUTH (A), BTN_EAST (B), BTN_NORTH (X), BTN_WEST (Y),
+#   BTN_TL (LB), BTN_TR (RB), BTN_SELECT, BTN_START, BTN_MODE (Home),
+#   BTN_THUMBL (L3), BTN_THUMBR (R3), HAT_UP, HAT_DOWN, HAT_LEFT, HAT_RIGHT
+# Run "padkeys --learn" to see the name of any button you press.
+
+device=any
+modifier=BTN_SELECT
+
+BTN_EAST=input keyevent 4
+BTN_WEST=input keyevent 187
+BTN_NORTH=cmd statusbar collapse
+BTN_TR=input keyevent 120
+HAT_UP=input keyevent 24
+HAT_DOWN=input keyevent 25
+HAT_LEFT=cmd statusbar expand-notifications
+HAT_RIGHT=cmd statusbar expand-settings
+BTN_TL=sh /data/adb/modules/nova_dock_kit/aspect-toggle.sh
