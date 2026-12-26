@@ -1,0 +1,6 @@
+# Shell scripts must keep Unix line endings or they break on Android
+*.sh                                    text eol=lf
+module/META-INF/com/google/android/*    text eol=lf
+module/module.prop                      text eol=lf
+module/padkeys.conf.default             text eol=lf
+module/padkeys                          binary
